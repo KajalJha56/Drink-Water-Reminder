@@ -1,5 +1,5 @@
 # Drink-Water-Reminder
--Drink Water Reminder App 💧
+-Drink Water Reminder 💧
 
 About the Project
 
